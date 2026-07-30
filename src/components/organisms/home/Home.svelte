@@ -43,17 +43,17 @@
 		<!-- TODO: add all the required links and an contact me button -->
 		<div class="flex flex-col gap-6 md:flex-row md:items-center">
 			<div class="flex gap-6 text-sm font-medium text-content-sub">
-				<a href="#link" class="transition-colors hover:text-content-main">LINKEDIN ↗</a>
-				<a href="#link" class="transition-colors hover:text-content-main">GITHUB ↗</a>
+				<a href="https://www.linkedin.com/in/vishwanath-s-54a065257/" class="transition-colors hover:text-content-main">LINKEDIN ↗</a>
+				<a href="https://github.com/VN-78" class="transition-colors hover:text-content-main">GITHUB ↗</a>
 			</div>
 		</div>
 	</div>
 
 	<div class="flex items-center justify-center lg:col-span-5 lg:justify-end">
-		<div
+		<!-- <div
 			class="bg-surface-alt flex aspect-square w-64 items-center justify-center rounded-2xl border border-border-subtle text-content-sub shadow-sm md:w-80 lg:w-96"
 		>
 			Avatar
-		</div>
+		</div> -->
 	</div>
 </section>
