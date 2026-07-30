@@ -1,9 +1,9 @@
-import Entropy from '../assets/images/Entropy.jpeg?enhanced';
-import Csv_analyzer_MCP_server from '../assets/images/csv_mcp.png?enhanced';
-import BiSync from '../assets/images/BiSync.png?enhanced';
-import panda from '../assets/images/panda.jpg?enhanced';
-import tiger from '../assets/images/tiger.jpg?enhanced';
-import vn from '../assets/images/Gemini_Generated_Image_hpp5e9hpp5e9hpp5.png?enhanced';
+import Entropy from '../assets/images/Entropy.webp?enhanced';
+import Csv_analyzer_MCP_server from '../assets/images/csv_mcp.webp?enhanced';
+import BiSync from '../assets/images/BiSync.webp?enhanced';
+// import panda from '../assets/images/panda.jpg?enhanced';
+// import tiger from '../assets/images/tiger.jpg?enhanced';
+// import vn from '../assets/images/Gemini_Generated_Image_hpp5e9hpp5e9hpp5.png?enhanced';
 import type { Picture } from '@sveltejs/enhanced-img';
 
 export type Project = {
@@ -32,35 +32,35 @@ export const projects: Project[] = [
 		image: Csv_analyzer_MCP_server,
 		link: 'https://github.com/VN-78/csv_analyzer_mcp_server',
 		colSpan: 'lg:col-span-1',
-		rowSpan: 'lg:row-span-1',
-	},
-	{
-		title: 'sample',
-		tags: ['design', 'development'],
-		image: panda,
-		link: 'https://github.com/VN-78',
-		colSpan: 'lg:col-span-1',
 		rowSpan: 'lg:row-span-2',
-		// aspectRatio: 1
 	},
-	{
-		title: 'tiger',
-		tags: ['design', 'development'],
-		image: tiger,
-		link: 'https://github.com/VN-78',
-		colSpan: 'lg:col-span-1',
-		rowSpan: 'lg:row-span-1',
-		// aspectRatio: 1
-  },
-  {
-		title: 'sample2',
-		tags: ['design', 'development'],
-		image: vn,
-		link: 'https://github.com/VN-78',
-		colSpan: 'lg:col-span-1',
-		rowSpan: 'lg:row-span-1',
-		// aspectRatio: 16 / 9
-	},
+	// {
+	// 	title: 'sample',
+	// 	tags: ['design', 'development'],
+	// 	image: panda,
+	// 	link: 'https://github.com/VN-78',
+	// 	colSpan: 'lg:col-span-1',
+	// 	rowSpan: 'lg:row-span-2',
+	// 	// aspectRatio: 1
+	// },
+	// {
+	// 	title: 'tiger',
+	// 	tags: ['design', 'development'],
+	// 	image: tiger,
+	// 	link: 'https://github.com/VN-78',
+	// 	colSpan: 'lg:col-span-1',
+	// 	rowSpan: 'lg:row-span-1',
+	// 	// aspectRatio: 1
+ //  },
+ //  {
+	// 	title: 'sample2',
+	// 	tags: ['design', 'development'],
+	// 	image: vn,
+	// 	link: 'https://github.com/VN-78',
+	// 	colSpan: 'lg:col-span-1',
+	// 	rowSpan: 'lg:row-span-1',
+	// 	// aspectRatio: 16 / 9
+	// },
   {
 		title: 'Entropy',
 		tags: ['React', 'Python', 'DuckDB'],
