@@ -48,7 +48,7 @@
 			</a>
 
 			<a
-				href="https://linkedin.com/in/your-profile"
+				href="https://www.linkedin.com/in/vishwanath-s-54a065257/"
 				target="_blank"
 				rel="noopener noreferrer"
 				class="text-content-sub transition-colors hover:text-content-main"
