@@ -2,10 +2,10 @@
 	import { onMount } from 'svelte';
 	import { fade } from 'svelte/transition';
 
-	import cat from '../../../lib/assets/images/cat-transparent-eyes.png?enhanced';
-	import catClosed from '../../../lib/assets/images/cat-eyes-closed.png?enhanced';
-	import pupil from '../../../lib/assets/images/cat-eye.png?enhanced';
-	import catTalking from '../../../lib/assets/images/cat-talking-final.png?enhanced';
+	import cat from '../../../lib/assets/images/cat-transparent-eyes.webp?enhanced';
+	import catClosed from '../../../lib/assets/images/cat-eyes-closed.webp?enhanced';
+	import pupil from '../../../lib/assets/images/cat-eye.webp?enhanced';
+	import catTalking from '../../../lib/assets/images/cat-talking-final.webp?enhanced';
 
 	let { status, isChatOpen = $bindable() }: { status: string; isChatOpen: boolean } = $props();
 
